@@ -1,0 +1,14 @@
+Item,Designator,Component Name,Description,Package / Type,Qty,Shop Link
+1,"U1, U2",ESP32-C3 SuperMini,Головний мікроконтролер (для Collar та Receiver),Модуль (DIP-16),2,https://prom.ua/ua/m8057159322067668736-plata-razrabotchika-ustrojstv.html?p=2619073432
+2,"U3, U4",Ai-Thinker Ra-02 (SX1278),Модуль LoRa радіозв'язку 433 MHz,SMD Module / IPEX,2,https://prom.ua/ua/m5905350367955778542-fpv-besprovodnoj-modul.html?p=2825896669
+3,"U5, U6",TBS M10N (u-blox M10),GPS/GNSS модуль високої точності,Модуль з керамічною антеною,2,https://drono.store/945-modul-gps-tbs-m10n-gps-glonass.html
+4,U7,SSD1306 OLED Display,Дисплей 128x64 I2C (для Receiver),Модуль (4-pin),1,https://prom.ua/ua/m5165753850011732553-modul-displeya-ssd1306.html?p=2389317439
+5,"U8, U9",TP4056 з захистом,Контролер зарядки LiPo акумулятора з USB-C,Готова плата-модуль,2,https://prom.ua/ua/m5848872612753816481-kontroller-zaryada-tp4056.html?p=1683707116
+6,"BAT1, BAT2",LiPo Battery 3.7V,Акумулятор 1000-1500мАг із платою захисту (PCM),LiPo Cell з конектором,2,https://prom.ua/ua/m-192159452580874986-akkumulyator-pol-352030.html?p=3017910413
+7,"SW1, SW2",SS-12D00G5,Повзунковий вимикач живлення (Slide Switch),Through-Hole (3-pin),2,On Hand
+8,"BZ1, BZ2",Active Buzzer 5V,Активний бузер (пищалка) для пошуку та сповіщень,THT (діаметр 9.5мм),2,On Hand
+9,"SB1, SB2",Tactile Button 6x6x5mm,"Кнопки керування меню (UP, DOWN для Receiver)",THT (4-pin),2,On Hand
+10,"D1, D2",LED 3mm / 0805,"Світлодіод індикації статусу (наприклад, зелений/синій)",THT або SMD 0805,2,On Hand
+11,"R1, R2",Resistor 220 Ohm,Обмежувальний резистор для світлодіода,THT / SMD 0805,2,On Hand
+12,"R3, R4",Resistor 10k Ohm,Резистори дільника напруги для заміру батареї,SMD 0805 (точність 1%),2,On Hand
+13,"ANT1, ANT2",433MHz Antenna,Антена для LoRa (пружинна або гнучка з u.FL/IPEX),u.FL / SMA,2,https://prom.ua/ua/m7582761562894234924-antenna-433-470mhz.html?p=2595173037
