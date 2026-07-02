@@ -1,0 +1,36 @@
+PROJECT_NAME = "HTTP Server"
+
+INPUT = .
+RECURSIVE = YES
+USE_MDFILE_AS_MAINPAGE = README.md
+MARKDOWN_SUPPORT = YES
+
+EXCLUDE = build cmake-build-debug .git docs html
+
+EXTRACT_ALL = YES
+EXTRACT_STATIC = YES
+
+GENERATE_HTML = YES
+GENERATE_LATEX = NO
+
+OUTPUT_DIRECTORY = docs
+
+CALL_GRAPH = YES
+CALLER_GRAPH = YES
+
+INCLUDE_GRAPH = YES
+INCLUDED_BY_GRAPH = YES
+
+SOURCE_BROWSER = YES
+INLINE_SOURCES = YES
+
+HAVE_DOT = YES
+DOT_IMAGE_FORMAT = svg
+INTERACTIVE_SVG = YES
+
+GENERATE_TREEVIEW = YES
+
+HTML_EXTRA_STYLESHEET = \
+docs/theme/doxygen-awesome.css \
+docs/theme/doxygen-awesome-sidebar-only.css \
+docs/theme/doxygen-awesome-sidebar-only-darkmode-toggle.css
